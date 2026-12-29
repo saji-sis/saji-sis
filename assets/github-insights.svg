@@ -33,7 +33,7 @@
   <g class="card" style="animation-delay:0.24s">
     <rect x="407" y="28" width="175.5" height="92" rx="12" fill="#18212A" stroke="#3A414A"/>
     <rect x="423" y="28" width="36" height="3" rx="1.5" fill="#F06A78"/>
-    <text x="423" y="80" class="big" fill="#FFFFFF">8</text>
+    <text x="423" y="80" class="big" fill="#FFFFFF">9</text>
     <text x="423" y="102" class="lbl" fill="#9AA4B2">FOLLOWERS</text>
   </g>
   <g class="card" style="animation-delay:0.36s">
